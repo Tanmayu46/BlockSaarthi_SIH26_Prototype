@@ -1,0 +1,6 @@
+failure_ref,asset_code,Gear Name/Number,failure_time,status,section_ref,location_km
+SMMS-F001,SMMS-SYN-03-02,Signal G-032,2026-09-25 11:20,Pending,SAAR-S03,5.4
+SMMS-F002,SMMS-SYN-05-02,Signal G-052,2026-09-27 09:40,Pending,SAAR-S05,3.0
+SMMS-F003,SMMS-SYN-04-02,Signal G-042,2026-09-28 14:10,Pending,SAAR-S04,4.9
+SMMS-F004,SMMS-SYN-02-03,Track Circuit G-023,2026-09-29 16:10,Pending,SAAR-S02,5.7
+SMMS-F005,SMMS-SYN-06-02,Signal G-062,2026-09-30 08:30,Pending,SAAR-S06,3.2

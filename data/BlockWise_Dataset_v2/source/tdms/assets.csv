@@ -1,0 +1,22 @@
+asset_ref,asset_type,section_ref,location_km,synthetic_status
+TDMS-SYN-01-01,OHE Mast/Portal,SAAR-S01,2.98,active
+TDMS-SYN-01-02,Cantilever Assembly,SAAR-S01,5.08,active
+TDMS-SYN-01-03,Section Insulator,SAAR-S01,7.18,active
+TDMS-SYN-02-01,OHE Mast/Portal,SAAR-S02,3.06,active
+TDMS-SYN-02-02,Cantilever Assembly,SAAR-S02,5.16,active
+TDMS-SYN-02-03,Section Insulator,SAAR-S02,7.26,active
+TDMS-SYN-03-01,OHE Mast/Portal,SAAR-S03,3.14,active
+TDMS-SYN-03-02,Cantilever Assembly,SAAR-S03,5.24,active
+TDMS-SYN-03-03,Section Insulator,SAAR-S03,7.34,active
+TDMS-SYN-04-01,OHE Mast/Portal,SAAR-S04,3.22,active
+TDMS-SYN-04-02,Cantilever Assembly,SAAR-S04,5.32,active
+TDMS-SYN-04-03,Section Insulator,SAAR-S04,7.42,active
+TDMS-SYN-05-01,OHE Mast/Portal,SAAR-S05,3.3,active
+TDMS-SYN-05-02,Cantilever Assembly,SAAR-S05,5.4,active
+TDMS-SYN-05-03,Section Insulator,SAAR-S05,7.5,active
+TDMS-SYN-06-01,OHE Mast/Portal,SAAR-S06,3.38,active
+TDMS-SYN-06-02,Cantilever Assembly,SAAR-S06,5.48,active
+TDMS-SYN-06-03,Section Insulator,SAAR-S06,7.58,active
+TDMS-SYN-07-01,OHE Mast/Portal,SAAR-S07,3.46,active
+TDMS-SYN-07-02,Cantilever Assembly,SAAR-S07,5.56,active
+TDMS-SYN-07-03,Section Insulator,SAAR-S07,6.2,active

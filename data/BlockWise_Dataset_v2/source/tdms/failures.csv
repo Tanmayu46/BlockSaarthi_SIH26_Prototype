@@ -1,0 +1,5 @@
+failure_ref,asset_ref,asset_type,failure_time,status,section_ref,location_km,finding_summary
+TDMS-F001,TDMS-SYN-03-01,OHE Mast/Portal,2026-09-25 13:00,Pending,SAAR-S03,6.0,OHE structural attention
+TDMS-F002,TDMS-SYN-05-01,OHE Mast/Portal,2026-09-26 15:20,Pending,SAAR-S05,3.8,OHE fitting attention
+TDMS-F003,TDMS-SYN-04-03,Section Insulator,2026-09-28 10:45,Pending,SAAR-S04,5.2,Section insulator maintenance
+TDMS-F004,TDMS-SYN-02-02,Cantilever Assembly,2026-09-29 12:10,Pending,SAAR-S02,4.5,Cantilever attention

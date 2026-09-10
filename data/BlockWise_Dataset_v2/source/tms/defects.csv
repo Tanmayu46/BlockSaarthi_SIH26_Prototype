@@ -1,0 +1,15 @@
+defect_ref,asset_ref,section_ref,location_km,detected_on,finding_summary,status,target_date
+TMS-D001,TMS-SYN-03-01,SAAR-S03,5.6,2026-09-24,Rail fracture,Open,2026-10-03
+TMS-D002,TMS-SYN-05-02,SAAR-S05,3.4,2026-09-25,Sleeper/track condition requiring attention,Open,2026-10-08
+TMS-D003,TMS-SYN-02-01,SAAR-S02,4.2,2026-09-20,Rail defect requiring attention,Open,2026-10-12
+TMS-D004,TMS-SYN-03-03,SAAR-S03,9.8,2026-09-26,Point & Crossing attention,Open,2026-10-15
+TMS-D005,TMS-SYN-04-01,SAAR-S04,2.7,2026-09-27,Rail/track attention,Open,2026-10-20
+TMS-D006,TMS-SYN-06-02,SAAR-S06,4.8,2026-09-28,Track condition attention,Open,2026-10-18
+TMS-D007,TMS-SYN-01-01,SAAR-S01,5.1,2026-09-29,Rail joint attention,Open,2026-10-16
+TMS-D008,TMS-SYN-07-02,SAAR-S07,2.3,2026-08-29,Routine track attention,Open,2026-10-30
+TMS-D009,TMS-SYN-02-02,SAAR-S02,6.1,2026-08-31,Routine sleeper attention,Open,2026-10-28
+TMS-D010,TMS-SYN-05-01,SAAR-S05,7.3,2026-09-01,Routine rail attention,Open,2026-11-02
+TMS-D011,TMS-SYN-01-03,SAAR-S01,8.2,2026-09-02,Routine P&C attention,Open,2026-10-25
+TMS-D012,TMS-SYN-06-01,SAAR-S06,2.1,2026-09-03,Routine rail attention,Open,2026-10-31
+TMS-D013,TMS-SYN-04-02,SAAR-S04,5.6,2026-09-04,Routine sleeper attention,Open,2026-11-04
+TMS-D014,TMS-SYN-07-01,SAAR-S07,4.7,2026-09-05,Routine rail attention,Open,2026-11-05

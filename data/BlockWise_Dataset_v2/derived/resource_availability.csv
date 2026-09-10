@@ -1,0 +1,11 @@
+resource_ref,department,section_ref,available_from,available_to,capability
+RES-ENG-01,Engineering,SAAR-S03,2026-10-01 21:30,2026-10-02 02:30,Rail/track work
+RES-SNT-01,S&T,SAAR-S03,2026-10-01 22:00,2026-10-02 01:30,Signalling work
+RES-TRD-01,TRD,SAAR-S03,2026-10-01 22:00,2026-10-02 02:00,Traction work
+RES-ENG-02,Engineering,SAAR-S05,2026-10-01 17:00,2026-10-01 23:30,Track work
+RES-SNT-02,S&T,SAAR-S05,2026-10-01 20:30,2026-10-02 00:30,Signalling work
+RES-ENG-03,Engineering,SAAR-S02,2026-10-01 21:30,2026-10-02 00:30,Track work
+RES-SNT-03,S&T,SAAR-S02,2026-10-01 22:30,2026-10-02 01:00,Signalling work
+RES-ENG-04,Engineering,SAAR-S04,2026-10-01 23:00,2026-10-02 03:00,Track work
+RES-SNT-04,S&T,SAAR-S04,2026-10-01 22:00,2026-10-02 01:30,Signalling work
+RES-TRD-04,TRD,SAAR-S04,2026-10-01 23:00,2026-10-02 02:30,Traction work

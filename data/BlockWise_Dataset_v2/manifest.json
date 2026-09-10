@@ -1,0 +1,33 @@
+{
+  "dataset_name": "BlockWise / BlockSaarthi Synthetic Source-Shaped Dataset v2",
+  "version": "2.0",
+  "generated": "2026-09-09",
+  "seed": 26027,
+  "scope": "One fictional division; four presentation-oriented scenarios",
+  "critical_disclaimer": "All records and values are synthetic. Source-shaped files do NOT claim to be exports, database schemas, APIs, or exact formats of Indian Railways systems. Exact public fields are retained only where public documentation supports them.",
+  "systems": [
+    "TMS",
+    "SMMS",
+    "TDMS",
+    "COA",
+    "RBS/BDMS"
+  ],
+  "scenario_count": 4,
+  "planning_window": "2026-10-01 to 2026-10-07 (prototype)",
+  "records": {
+    "stations": 8,
+    "sections": 7,
+    "tms_assets": 21,
+    "tms_inspections": 36,
+    "tms_defects": 14,
+    "smms_assets": 21,
+    "smms_maintenance": 21,
+    "smms_failures": 5,
+    "tdms_assets": 21,
+    "tdms_inspections": 30,
+    "tdms_failures": 4,
+    "coa_occupancy_intervals": 35,
+    "rbs_demands": 7,
+    "active_requests": 20
+  }
+}

@@ -1,0 +1,2443 @@
+{
+  "manifest": {
+    "dataset_name": "BlockWise / BlockSaarthi Synthetic Source-Shaped Dataset v2",
+    "version": "2.0",
+    "generated": "2026-09-09",
+    "seed": 26027,
+    "scope": "One fictional division; four presentation-oriented scenarios",
+    "critical_disclaimer": "All records and values are synthetic. Source-shaped files do NOT claim to be exports, database schemas, APIs, or exact formats of Indian Railways systems. Exact public fields are retained only where public documentation supports them.",
+    "systems": [
+      "TMS",
+      "SMMS",
+      "TDMS",
+      "COA",
+      "RBS/BDMS"
+    ],
+    "scenario_count": 4,
+    "planning_window": "2026-10-01 to 2026-10-07 (prototype)",
+    "records": {
+      "stations": 8,
+      "sections": 7,
+      "tms_assets": 21,
+      "tms_inspections": 36,
+      "tms_defects": 14,
+      "smms_assets": 21,
+      "smms_maintenance": 21,
+      "smms_failures": 5,
+      "tdms_assets": 21,
+      "tdms_inspections": 30,
+      "tdms_failures": 4,
+      "coa_occupancy_intervals": 35,
+      "rbs_demands": 7,
+      "active_requests": 20
+    }
+  },
+  "reference": {
+    "sections": [
+      {
+        "section_id": "SAAR-S01",
+        "from_station_id": "SAAR-ST01",
+        "to_station_id": "SAAR-ST02",
+        "length_km": 12.4,
+        "chainage_start_km": 0,
+        "chainage_end_km": 12.4
+      },
+      {
+        "section_id": "SAAR-S02",
+        "from_station_id": "SAAR-ST02",
+        "to_station_id": "SAAR-ST03",
+        "length_km": 9.1,
+        "chainage_start_km": 12.4,
+        "chainage_end_km": 21.5
+      },
+      {
+        "section_id": "SAAR-S03",
+        "from_station_id": "SAAR-ST03",
+        "to_station_id": "SAAR-ST04",
+        "length_km": 14.8,
+        "chainage_start_km": 21.5,
+        "chainage_end_km": 36.3
+      },
+      {
+        "section_id": "SAAR-S04",
+        "from_station_id": "SAAR-ST04",
+        "to_station_id": "SAAR-ST05",
+        "length_km": 8.6,
+        "chainage_start_km": 36.3,
+        "chainage_end_km": 44.9
+      },
+      {
+        "section_id": "SAAR-S05",
+        "from_station_id": "SAAR-ST05",
+        "to_station_id": "SAAR-ST06",
+        "length_km": 11.2,
+        "chainage_start_km": 44.9,
+        "chainage_end_km": 56.1
+      },
+      {
+        "section_id": "SAAR-S06",
+        "from_station_id": "SAAR-ST06",
+        "to_station_id": "SAAR-ST07",
+        "length_km": 7.7,
+        "chainage_start_km": 56.1,
+        "chainage_end_km": 63.8
+      },
+      {
+        "section_id": "SAAR-S07",
+        "from_station_id": "SAAR-ST07",
+        "to_station_id": "SAAR-ST08",
+        "length_km": 6.3,
+        "chainage_start_km": 63.8,
+        "chainage_end_km": 70.1
+      }
+    ],
+    "stations": [
+      {
+        "station_id": "SAAR-ST01",
+        "station_name": "Jn",
+        "station_role": "junction",
+        "latitude": 23.11,
+        "longitude": 78.42
+      },
+      {
+        "station_id": "SAAR-ST02",
+        "station_name": "Madhavpur",
+        "station_role": "station",
+        "latitude": 23.145,
+        "longitude": 78.485
+      },
+      {
+        "station_id": "SAAR-ST03",
+        "station_name": "Keshavganj",
+        "station_role": "station",
+        "latitude": 23.175,
+        "longitude": 78.535
+      },
+      {
+        "station_id": "SAAR-ST04",
+        "station_name": "Nandipur",
+        "station_role": "station",
+        "latitude": 23.23,
+        "longitude": 78.61
+      },
+      {
+        "station_id": "SAAR-ST05",
+        "station_name": "Devgarh",
+        "station_role": "station",
+        "latitude": 23.265,
+        "longitude": 78.665
+      },
+      {
+        "station_id": "SAAR-ST06",
+        "station_name": "Rampur",
+        "station_role": "station",
+        "latitude": 23.315,
+        "longitude": 78.725
+      },
+      {
+        "station_id": "SAAR-ST07",
+        "station_name": "Shivnagar",
+        "station_role": "station",
+        "latitude": 23.35,
+        "longitude": 78.775
+      },
+      {
+        "station_id": "SAAR-ST08",
+        "station_name": "Nagar",
+        "station_role": "terminus",
+        "latitude": 23.38,
+        "longitude": 78.825
+      }
+    ],
+    "dataDictionary": [
+      {
+        "file": "reference/stations.csv",
+        "field": "station_id",
+        "classification": "REFERENCE",
+        "meaning": "records.",
+        "datatype": "string/number",
+        "evidence_or_note": "extract."
+      },
+      {
+        "file": "reference/stations.csv",
+        "field": "station_name",
+        "classification": "REFERENCE",
+        "meaning": "records.",
+        "datatype": "string/number",
+        "evidence_or_note": "extract."
+      },
+      {
+        "file": "reference/stations.csv",
+        "field": "station_role",
+        "classification": "REFERENCE",
+        "meaning": "records.",
+        "datatype": "string/number",
+        "evidence_or_note": "extract."
+      },
+      {
+        "file": "reference/stations.csv",
+        "field": "latitude",
+        "classification": "REFERENCE",
+        "meaning": "records.",
+        "datatype": "string/number",
+        "evidence_or_note": "extract."
+      },
+      {
+        "file": "reference/stations.csv",
+        "field": "longitude",
+        "classification": "REFERENCE",
+        "meaning": "records.",
+        "datatype": "string/number",
+        "evidence_or_note": "extract."
+      },
+      {
+        "file": "reference/sections.csv",
+        "field": "section_id",
+        "classification": "REFERENCE",
+        "meaning": "records.",
+        "datatype": "string/number",
+        "evidence_or_note": "extract."
+      },
+      {
+        "file": "reference/sections.csv",
+        "field": "from_station_id",
+        "classification": "REFERENCE",
+        "meaning": "records.",
+        "datatype": "string/number",
+        "evidence_or_note": "extract."
+      },
+      {
+        "file": "reference/sections.csv",
+        "field": "to_station_id",
+        "classification": "REFERENCE",
+        "meaning": "records.",
+        "datatype": "string/number",
+        "evidence_or_note": "extract."
+      },
+      {
+        "file": "reference/sections.csv",
+        "field": "length_km",
+        "classification": "REFERENCE",
+        "meaning": "records.",
+        "datatype": "string/number",
+        "evidence_or_note": "extract."
+      },
+      {
+        "file": "reference/sections.csv",
+        "field": "chainage_start_km",
+        "classification": "REFERENCE",
+        "meaning": "records.",
+        "datatype": "string/number",
+        "evidence_or_note": "extract."
+      },
+      {
+        "file": "reference/sections.csv",
+        "field": "chainage_end_km",
+        "classification": "REFERENCE",
+        "meaning": "records.",
+        "datatype": "string/number",
+        "evidence_or_note": "extract."
+      },
+      {
+        "file": "source/tms/assets.csv",
+        "field": "asset_ref",
+        "classification": "unavailable",
+        "meaning": "linkage.",
+        "datatype": "string/number",
+        "evidence_or_note": "CRIS TMS publicly documents track asset register/details, but not a public database schema."
+      },
+      {
+        "file": "source/tms/assets.csv",
+        "field": "asset_type",
+        "classification": "normalization",
+        "meaning": "linkage.",
+        "datatype": "string/number",
+        "evidence_or_note": "CRIS TMS publicly documents track asset register/details, but not a public database schema."
+      },
+      {
+        "file": "source/tms/assets.csv",
+        "field": "section_ref",
+        "classification": "unavailable",
+        "meaning": "linkage.",
+        "datatype": "string/number",
+        "evidence_or_note": "CRIS TMS publicly documents track asset register/details, but not a public database schema."
+      },
+      {
+        "file": "source/tms/assets.csv",
+        "field": "location_km",
+        "classification": "unavailable",
+        "meaning": "linkage.",
+        "datatype": "string/number",
+        "evidence_or_note": "CRIS TMS publicly documents track asset register/details, but not a public database schema."
+      },
+      {
+        "file": "source/tms/assets.csv",
+        "field": "synthetic_status",
+        "classification": "normalization",
+        "meaning": "linkage.",
+        "datatype": "string/number",
+        "evidence_or_note": "CRIS TMS publicly documents track asset register/details, but not a public database schema."
+      },
+      {
+        "file": "source/tms/inspections.csv",
+        "field": "inspection_ref",
+        "classification": "unavailable",
+        "meaning": "context.",
+        "datatype": "string/date",
+        "evidence_or_note": "public."
+      },
+      {
+        "file": "source/tms/inspections.csv",
+        "field": "section_ref",
+        "classification": "unavailable",
+        "meaning": "context.",
+        "datatype": "string/date",
+        "evidence_or_note": "public."
+      },
+      {
+        "file": "source/tms/inspections.csv",
+        "field": "location_km",
+        "classification": "unavailable",
+        "meaning": "context.",
+        "datatype": "string/date",
+        "evidence_or_note": "public."
+      },
+      {
+        "file": "source/tms/inspections.csv",
+        "field": "inspection_date",
+        "classification": "unavailable",
+        "meaning": "context.",
+        "datatype": "string/date",
+        "evidence_or_note": "public."
+      },
+      {
+        "file": "source/tms/inspections.csv",
+        "field": "inspection_type",
+        "classification": "unavailable",
+        "meaning": "context.",
+        "datatype": "string/date",
+        "evidence_or_note": "public."
+      },
+      {
+        "file": "source/tms/inspections.csv",
+        "field": "finding_summary",
+        "classification": "unavailable",
+        "meaning": "context.",
+        "datatype": "string/date",
+        "evidence_or_note": "public."
+      },
+      {
+        "file": "source/tms/defects.csv",
+        "field": "defect_ref",
+        "classification": "unavailable",
+        "meaning": "entry.",
+        "datatype": "string/date/number",
+        "evidence_or_note": "CRIS TMS publicly documents fracture entry, USFD entry and rail/weld failure reporting; exact field schema is not public."
+      },
+      {
+        "file": "source/tms/defects.csv",
+        "field": "asset_ref",
+        "classification": "unavailable",
+        "meaning": "entry.",
+        "datatype": "string/date/number",
+        "evidence_or_note": "CRIS TMS publicly documents fracture entry, USFD entry and rail/weld failure reporting; exact field schema is not public."
+      },
+      {
+        "file": "source/tms/defects.csv",
+        "field": "section_ref",
+        "classification": "unavailable",
+        "meaning": "entry.",
+        "datatype": "string/date/number",
+        "evidence_or_note": "CRIS TMS publicly documents fracture entry, USFD entry and rail/weld failure reporting; exact field schema is not public."
+      },
+      {
+        "file": "source/tms/defects.csv",
+        "field": "location_km",
+        "classification": "unavailable",
+        "meaning": "entry.",
+        "datatype": "string/date/number",
+        "evidence_or_note": "CRIS TMS publicly documents fracture entry, USFD entry and rail/weld failure reporting; exact field schema is not public."
+      },
+      {
+        "file": "source/tms/defects.csv",
+        "field": "detected_on",
+        "classification": "unavailable",
+        "meaning": "entry.",
+        "datatype": "string/date/number",
+        "evidence_or_note": "CRIS TMS publicly documents fracture entry, USFD entry and rail/weld failure reporting; exact field schema is not public."
+      },
+      {
+        "file": "source/tms/defects.csv",
+        "field": "finding_summary",
+        "classification": "unavailable",
+        "meaning": "entry.",
+        "datatype": "string/date/number",
+        "evidence_or_note": "CRIS TMS publicly documents fracture entry, USFD entry and rail/weld failure reporting; exact field schema is not public."
+      },
+      {
+        "file": "source/tms/defects.csv",
+        "field": "status",
+        "classification": "unavailable",
+        "meaning": "entry.",
+        "datatype": "string/date/number",
+        "evidence_or_note": "CRIS TMS publicly documents fracture entry, USFD entry and rail/weld failure reporting; exact field schema is not public."
+      },
+      {
+        "file": "source/tms/defects.csv",
+        "field": "target_date",
+        "classification": "unavailable",
+        "meaning": "entry.",
+        "datatype": "string/date/number",
+        "evidence_or_note": "CRIS TMS publicly documents fracture entry, USFD entry and rail/weld failure reporting; exact field schema is not public."
+      },
+      {
+        "file": "source/smms/asset_register.csv",
+        "field": "asset_code",
+        "classification": "material",
+        "meaning": "field.",
+        "datatype": "string/number/date",
+        "evidence_or_note": "public."
+      },
+      {
+        "file": "source/smms/asset_register.csv",
+        "field": "Name/Number",
+        "classification": "material",
+        "meaning": "field.",
+        "datatype": "string/number/date",
+        "evidence_or_note": "public."
+      },
+      {
+        "file": "source/smms/asset_register.csv",
+        "field": "type",
+        "classification": "material",
+        "meaning": "field.",
+        "datatype": "string/number/date",
+        "evidence_or_note": "public."
+      },
+      {
+        "file": "source/smms/asset_register.csv",
+        "field": "section_ref",
+        "classification": "unavailable",
+        "meaning": "field.",
+        "datatype": "string/number/date",
+        "evidence_or_note": "public."
+      },
+      {
+        "file": "source/smms/asset_register.csv",
+        "field": "location_km",
+        "classification": "unavailable",
+        "meaning": "field.",
+        "datatype": "string/number/date",
+        "evidence_or_note": "public."
+      },
+      {
+        "file": "source/smms/asset_register.csv",
+        "field": "Make",
+        "classification": "material",
+        "meaning": "field.",
+        "datatype": "string/number/date",
+        "evidence_or_note": "public."
+      },
+      {
+        "file": "source/smms/asset_register.csv",
+        "field": "Model",
+        "classification": "material",
+        "meaning": "field.",
+        "datatype": "string/number/date",
+        "evidence_or_note": "public."
+      },
+      {
+        "file": "source/smms/asset_register.csv",
+        "field": "Number",
+        "classification": "material",
+        "meaning": "field.",
+        "datatype": "string/number/date",
+        "evidence_or_note": "public."
+      },
+      {
+        "file": "source/smms/asset_register.csv",
+        "field": "installation_date",
+        "classification": "unavailable",
+        "meaning": "field.",
+        "datatype": "string/number/date",
+        "evidence_or_note": "public."
+      },
+      {
+        "file": "source/smms/asset_register.csv",
+        "field": "synthetic_status",
+        "classification": "material",
+        "meaning": "field.",
+        "datatype": "string/number/date",
+        "evidence_or_note": "public."
+      },
+      {
+        "file": "source/smms/maintenance.csv",
+        "field": "maintenance_ref",
+        "classification": "normalization",
+        "meaning": "field.",
+        "datatype": "string/date/number",
+        "evidence_or_note": "synthetic."
+      },
+      {
+        "file": "source/smms/maintenance.csv",
+        "field": "asset_code",
+        "classification": "material",
+        "meaning": "field.",
+        "datatype": "string/date/number",
+        "evidence_or_note": "synthetic."
+      },
+      {
+        "file": "source/smms/maintenance.csv",
+        "field": "Name/Number",
+        "classification": "material",
+        "meaning": "field.",
+        "datatype": "string/date/number",
+        "evidence_or_note": "synthetic."
+      },
+      {
+        "file": "source/smms/maintenance.csv",
+        "field": "code",
+        "classification": "material",
+        "meaning": "field.",
+        "datatype": "string/date/number",
+        "evidence_or_note": "synthetic."
+      },
+      {
+        "file": "source/smms/maintenance.csv",
+        "field": "Periodicity",
+        "classification": "material",
+        "meaning": "field.",
+        "datatype": "string/date/number",
+        "evidence_or_note": "synthetic."
+      },
+      {
+        "file": "source/smms/maintenance.csv",
+        "field": "date",
+        "classification": "material",
+        "meaning": "field.",
+        "datatype": "string/date/number",
+        "evidence_or_note": "synthetic."
+      },
+      {
+        "file": "source/smms/maintenance.csv",
+        "field": "by",
+        "classification": "material",
+        "meaning": "field.",
+        "datatype": "string/date/number",
+        "evidence_or_note": "synthetic."
+      },
+      {
+        "file": "source/smms/maintenance.csv",
+        "field": "Location",
+        "classification": "material",
+        "meaning": "field.",
+        "datatype": "string/date/number",
+        "evidence_or_note": "synthetic."
+      },
+      {
+        "file": "source/smms/maintenance.csv",
+        "field": "Required",
+        "classification": "material",
+        "meaning": "field.",
+        "datatype": "string/date/number",
+        "evidence_or_note": "synthetic."
+      },
+      {
+        "file": "source/smms/maintenance.csv",
+        "field": "Overdue",
+        "classification": "material",
+        "meaning": "field.",
+        "datatype": "string/date/number",
+        "evidence_or_note": "synthetic."
+      },
+      {
+        "file": "source/smms/maintenance.csv",
+        "field": "Health",
+        "classification": "material",
+        "meaning": "field.",
+        "datatype": "string/date/number",
+        "evidence_or_note": "synthetic."
+      },
+      {
+        "file": "source/smms/failures.csv",
+        "field": "failure_ref",
+        "classification": "unavailable",
+        "meaning": "register.",
+        "datatype": "string/date/number",
+        "evidence_or_note": "documented."
+      },
+      {
+        "file": "source/smms/failures.csv",
+        "field": "asset_code",
+        "classification": "unavailable",
+        "meaning": "register.",
+        "datatype": "string/date/number",
+        "evidence_or_note": "documented."
+      },
+      {
+        "file": "source/smms/failures.csv",
+        "field": "Name/Number",
+        "classification": "unavailable",
+        "meaning": "register.",
+        "datatype": "string/date/number",
+        "evidence_or_note": "documented."
+      },
+      {
+        "file": "source/smms/failures.csv",
+        "field": "failure_time",
+        "classification": "unavailable",
+        "meaning": "register.",
+        "datatype": "string/date/number",
+        "evidence_or_note": "documented."
+      },
+      {
+        "file": "source/smms/failures.csv",
+        "field": "status",
+        "classification": "unavailable",
+        "meaning": "register.",
+        "datatype": "string/date/number",
+        "evidence_or_note": "documented."
+      },
+      {
+        "file": "source/smms/failures.csv",
+        "field": "section_ref",
+        "classification": "unavailable",
+        "meaning": "register.",
+        "datatype": "string/date/number",
+        "evidence_or_note": "documented."
+      },
+      {
+        "file": "source/smms/failures.csv",
+        "field": "location_km",
+        "classification": "unavailable",
+        "meaning": "register.",
+        "datatype": "string/date/number",
+        "evidence_or_note": "documented."
+      },
+      {
+        "file": "source/tdms/assets.csv",
+        "field": "asset_ref",
+        "classification": "unavailable",
+        "meaning": "scope.",
+        "datatype": "string/date/number",
+        "evidence_or_note": "CRIS TDMS documents traction asset masters, inspection/maintenance, OHE failure and power-block related functionality; exact public schema unavailable."
+      },
+      {
+        "file": "source/tdms/assets.csv",
+        "field": "asset_type",
+        "classification": "unavailable",
+        "meaning": "scope.",
+        "datatype": "string/date/number",
+        "evidence_or_note": "CRIS TDMS documents traction asset masters, inspection/maintenance, OHE failure and power-block related functionality; exact public schema unavailable."
+      },
+      {
+        "file": "source/tdms/assets.csv",
+        "field": "section_ref",
+        "classification": "unavailable",
+        "meaning": "scope.",
+        "datatype": "string/date/number",
+        "evidence_or_note": "CRIS TDMS documents traction asset masters, inspection/maintenance, OHE failure and power-block related functionality; exact public schema unavailable."
+      },
+      {
+        "file": "source/tdms/assets.csv",
+        "field": "location_km",
+        "classification": "unavailable",
+        "meaning": "scope.",
+        "datatype": "string/date/number",
+        "evidence_or_note": "CRIS TDMS documents traction asset masters, inspection/maintenance, OHE failure and power-block related functionality; exact public schema unavailable."
+      },
+      {
+        "file": "source/tdms/assets.csv",
+        "field": "synthetic_status",
+        "classification": "unavailable",
+        "meaning": "scope.",
+        "datatype": "string/date/number",
+        "evidence_or_note": "CRIS TDMS documents traction asset masters, inspection/maintenance, OHE failure and power-block related functionality; exact public schema unavailable."
+      },
+      {
+        "file": "source/tdms/inspections.csv",
+        "field": "inspection_ref",
+        "classification": "unavailable",
+        "meaning": "scope.",
+        "datatype": "string/date/number",
+        "evidence_or_note": "CRIS TDMS documents traction asset masters, inspection/maintenance, OHE failure and power-block related functionality; exact public schema unavailable."
+      },
+      {
+        "file": "source/tdms/inspections.csv",
+        "field": "section_ref",
+        "classification": "unavailable",
+        "meaning": "scope.",
+        "datatype": "string/date/number",
+        "evidence_or_note": "CRIS TDMS documents traction asset masters, inspection/maintenance, OHE failure and power-block related functionality; exact public schema unavailable."
+      },
+      {
+        "file": "source/tdms/inspections.csv",
+        "field": "location_km",
+        "classification": "unavailable",
+        "meaning": "scope.",
+        "datatype": "string/date/number",
+        "evidence_or_note": "CRIS TDMS documents traction asset masters, inspection/maintenance, OHE failure and power-block related functionality; exact public schema unavailable."
+      },
+      {
+        "file": "source/tdms/inspections.csv",
+        "field": "inspection_date",
+        "classification": "unavailable",
+        "meaning": "scope.",
+        "datatype": "string/date/number",
+        "evidence_or_note": "CRIS TDMS documents traction asset masters, inspection/maintenance, OHE failure and power-block related functionality; exact public schema unavailable."
+      },
+      {
+        "file": "source/tdms/inspections.csv",
+        "field": "inspection_channel",
+        "classification": "unavailable",
+        "meaning": "scope.",
+        "datatype": "string/date/number",
+        "evidence_or_note": "CRIS TDMS documents traction asset masters, inspection/maintenance, OHE failure and power-block related functionality; exact public schema unavailable."
+      },
+      {
+        "file": "source/tdms/inspections.csv",
+        "field": "finding_summary",
+        "classification": "unavailable",
+        "meaning": "scope.",
+        "datatype": "string/date/number",
+        "evidence_or_note": "CRIS TDMS documents traction asset masters, inspection/maintenance, OHE failure and power-block related functionality; exact public schema unavailable."
+      },
+      {
+        "file": "source/tdms/failures.csv",
+        "field": "failure_ref",
+        "classification": "unavailable",
+        "meaning": "scope.",
+        "datatype": "string/date/number",
+        "evidence_or_note": "CRIS TDMS documents traction asset masters, inspection/maintenance, OHE failure and power-block related functionality; exact public schema unavailable."
+      },
+      {
+        "file": "source/tdms/failures.csv",
+        "field": "asset_ref",
+        "classification": "unavailable",
+        "meaning": "scope.",
+        "datatype": "string/date/number",
+        "evidence_or_note": "CRIS TDMS documents traction asset masters, inspection/maintenance, OHE failure and power-block related functionality; exact public schema unavailable."
+      },
+      {
+        "file": "source/tdms/failures.csv",
+        "field": "asset_type",
+        "classification": "unavailable",
+        "meaning": "scope.",
+        "datatype": "string/date/number",
+        "evidence_or_note": "CRIS TDMS documents traction asset masters, inspection/maintenance, OHE failure and power-block related functionality; exact public schema unavailable."
+      },
+      {
+        "file": "source/tdms/failures.csv",
+        "field": "failure_time",
+        "classification": "unavailable",
+        "meaning": "scope.",
+        "datatype": "string/date/number",
+        "evidence_or_note": "CRIS TDMS documents traction asset masters, inspection/maintenance, OHE failure and power-block related functionality; exact public schema unavailable."
+      },
+      {
+        "file": "source/tdms/failures.csv",
+        "field": "status",
+        "classification": "unavailable",
+        "meaning": "scope.",
+        "datatype": "string/date/number",
+        "evidence_or_note": "CRIS TDMS documents traction asset masters, inspection/maintenance, OHE failure and power-block related functionality; exact public schema unavailable."
+      },
+      {
+        "file": "source/tdms/failures.csv",
+        "field": "section_ref",
+        "classification": "unavailable",
+        "meaning": "scope.",
+        "datatype": "string/date/number",
+        "evidence_or_note": "CRIS TDMS documents traction asset masters, inspection/maintenance, OHE failure and power-block related functionality; exact public schema unavailable."
+      },
+      {
+        "file": "source/tdms/failures.csv",
+        "field": "location_km",
+        "classification": "unavailable",
+        "meaning": "scope.",
+        "datatype": "string/date/number",
+        "evidence_or_note": "CRIS TDMS documents traction asset masters, inspection/maintenance, OHE failure and power-block related functionality; exact public schema unavailable."
+      },
+      {
+        "file": "source/tdms/failures.csv",
+        "field": "finding_summary",
+        "classification": "unavailable",
+        "meaning": "scope.",
+        "datatype": "string/date/number",
+        "evidence_or_note": "CRIS TDMS documents traction asset masters, inspection/maintenance, OHE failure and power-block related functionality; exact public schema unavailable."
+      },
+      {
+        "file": "source/coa/section_occupancy_intervals.csv",
+        "field": "train_ref",
+        "classification": "unavailable",
+        "meaning": "checks.",
+        "datatype": "string/datetime",
+        "evidence_or_note": "COA is publicly documented as a control-office/train-operation system; exact public data schema is not available. This file is a BlockSaarthi normalization, not an actual COA export."
+      },
+      {
+        "file": "source/coa/section_occupancy_intervals.csv",
+        "field": "service_type",
+        "classification": "unavailable",
+        "meaning": "checks.",
+        "datatype": "string/datetime",
+        "evidence_or_note": "COA is publicly documented as a control-office/train-operation system; exact public data schema is not available. This file is a BlockSaarthi normalization, not an actual COA export."
+      },
+      {
+        "file": "source/coa/section_occupancy_intervals.csv",
+        "field": "section_ref",
+        "classification": "unavailable",
+        "meaning": "checks.",
+        "datatype": "string/datetime",
+        "evidence_or_note": "COA is publicly documented as a control-office/train-operation system; exact public data schema is not available. This file is a BlockSaarthi normalization, not an actual COA export."
+      },
+      {
+        "file": "source/coa/section_occupancy_intervals.csv",
+        "field": "entry_time",
+        "classification": "unavailable",
+        "meaning": "checks.",
+        "datatype": "string/datetime",
+        "evidence_or_note": "COA is publicly documented as a control-office/train-operation system; exact public data schema is not available. This file is a BlockSaarthi normalization, not an actual COA export."
+      },
+      {
+        "file": "source/coa/section_occupancy_intervals.csv",
+        "field": "exit_time",
+        "classification": "unavailable",
+        "meaning": "checks.",
+        "datatype": "string/datetime",
+        "evidence_or_note": "COA is publicly documented as a control-office/train-operation system; exact public data schema is not available. This file is a BlockSaarthi normalization, not an actual COA export."
+      },
+      {
+        "file": "source/rbs/block_demands.csv",
+        "field": "demand_ref",
+        "classification": "unavailable",
+        "meaning": "record.",
+        "datatype": "string/datetime",
+        "evidence_or_note": "Public/current material documents block demands, statuses, department/section/time context and integrated/shadow concepts; exact database schema is not public."
+      },
+      {
+        "file": "source/rbs/block_demands.csv",
+        "field": "department",
+        "classification": "unavailable",
+        "meaning": "record.",
+        "datatype": "string/datetime",
+        "evidence_or_note": "Public/current material documents block demands, statuses, department/section/time context and integrated/shadow concepts; exact database schema is not public."
+      },
+      {
+        "file": "source/rbs/block_demands.csv",
+        "field": "section_ref",
+        "classification": "unavailable",
+        "meaning": "record.",
+        "datatype": "string/datetime",
+        "evidence_or_note": "Public/current material documents block demands, statuses, department/section/time context and integrated/shadow concepts; exact database schema is not public."
+      },
+      {
+        "file": "source/rbs/block_demands.csv",
+        "field": "requested_start",
+        "classification": "unavailable",
+        "meaning": "record.",
+        "datatype": "string/datetime",
+        "evidence_or_note": "Public/current material documents block demands, statuses, department/section/time context and integrated/shadow concepts; exact database schema is not public."
+      },
+      {
+        "file": "source/rbs/block_demands.csv",
+        "field": "requested_end",
+        "classification": "unavailable",
+        "meaning": "record.",
+        "datatype": "string/datetime",
+        "evidence_or_note": "Public/current material documents block demands, statuses, department/section/time context and integrated/shadow concepts; exact database schema is not public."
+      },
+      {
+        "file": "source/rbs/block_demands.csv",
+        "field": "status",
+        "classification": "unavailable",
+        "meaning": "record.",
+        "datatype": "string/datetime",
+        "evidence_or_note": "Public/current material documents block demands, statuses, department/section/time context and integrated/shadow concepts; exact database schema is not public."
+      },
+      {
+        "file": "source/rbs/block_demands.csv",
+        "field": "work_summary",
+        "classification": "unavailable",
+        "meaning": "record.",
+        "datatype": "string/datetime",
+        "evidence_or_note": "Public/current material documents block demands, statuses, department/section/time context and integrated/shadow concepts; exact database schema is not public."
+      },
+      {
+        "file": "source/rbs/existing_approved_blocks.csv",
+        "field": "demand_ref",
+        "classification": "unavailable",
+        "meaning": "record.",
+        "datatype": "string/datetime",
+        "evidence_or_note": "Public/current material documents block demands, statuses, department/section/time context and integrated/shadow concepts; exact database schema is not public."
+      },
+      {
+        "file": "source/rbs/existing_approved_blocks.csv",
+        "field": "department",
+        "classification": "unavailable",
+        "meaning": "record.",
+        "datatype": "string/datetime",
+        "evidence_or_note": "Public/current material documents block demands, statuses, department/section/time context and integrated/shadow concepts; exact database schema is not public."
+      },
+      {
+        "file": "source/rbs/existing_approved_blocks.csv",
+        "field": "section_ref",
+        "classification": "unavailable",
+        "meaning": "record.",
+        "datatype": "string/datetime",
+        "evidence_or_note": "Public/current material documents block demands, statuses, department/section/time context and integrated/shadow concepts; exact database schema is not public."
+      },
+      {
+        "file": "source/rbs/existing_approved_blocks.csv",
+        "field": "requested_start",
+        "classification": "unavailable",
+        "meaning": "record.",
+        "datatype": "string/datetime",
+        "evidence_or_note": "Public/current material documents block demands, statuses, department/section/time context and integrated/shadow concepts; exact database schema is not public."
+      },
+      {
+        "file": "source/rbs/existing_approved_blocks.csv",
+        "field": "requested_end",
+        "classification": "unavailable",
+        "meaning": "record.",
+        "datatype": "string/datetime",
+        "evidence_or_note": "Public/current material documents block demands, statuses, department/section/time context and integrated/shadow concepts; exact database schema is not public."
+      },
+      {
+        "file": "source/rbs/existing_approved_blocks.csv",
+        "field": "status",
+        "classification": "unavailable",
+        "meaning": "record.",
+        "datatype": "string/datetime",
+        "evidence_or_note": "Public/current material documents block demands, statuses, department/section/time context and integrated/shadow concepts; exact database schema is not public."
+      },
+      {
+        "file": "source/rbs/existing_approved_blocks.csv",
+        "field": "work_summary",
+        "classification": "unavailable",
+        "meaning": "record.",
+        "datatype": "string/datetime",
+        "evidence_or_note": "Public/current material documents block demands, statuses, department/section/time context and integrated/shadow concepts; exact database schema is not public."
+      },
+      {
+        "file": "derived/maintenance_candidates.csv",
+        "field": "request_ref",
+        "classification": "NORMALIZATION",
+        "meaning": "optimizer.",
+        "datatype": "string/number/datetime",
+        "evidence_or_note": "format."
+      },
+      {
+        "file": "derived/maintenance_candidates.csv",
+        "field": "department",
+        "classification": "NORMALIZATION",
+        "meaning": "optimizer.",
+        "datatype": "string/number/datetime",
+        "evidence_or_note": "format."
+      },
+      {
+        "file": "derived/maintenance_candidates.csv",
+        "field": "source_system",
+        "classification": "NORMALIZATION",
+        "meaning": "optimizer.",
+        "datatype": "string/number/datetime",
+        "evidence_or_note": "format."
+      },
+      {
+        "file": "derived/maintenance_candidates.csv",
+        "field": "source_ref",
+        "classification": "NORMALIZATION",
+        "meaning": "optimizer.",
+        "datatype": "string/number/datetime",
+        "evidence_or_note": "format."
+      },
+      {
+        "file": "derived/maintenance_candidates.csv",
+        "field": "section_ref",
+        "classification": "NORMALIZATION",
+        "meaning": "optimizer.",
+        "datatype": "string/number/datetime",
+        "evidence_or_note": "format."
+      },
+      {
+        "file": "derived/maintenance_candidates.csv",
+        "field": "location_km",
+        "classification": "NORMALIZATION",
+        "meaning": "optimizer.",
+        "datatype": "string/number/datetime",
+        "evidence_or_note": "format."
+      },
+      {
+        "file": "derived/maintenance_candidates.csv",
+        "field": "work_summary",
+        "classification": "NORMALIZATION",
+        "meaning": "optimizer.",
+        "datatype": "string/number/datetime",
+        "evidence_or_note": "format."
+      },
+      {
+        "file": "derived/maintenance_candidates.csv",
+        "field": "reported_at",
+        "classification": "NORMALIZATION",
+        "meaning": "optimizer.",
+        "datatype": "string/number/datetime",
+        "evidence_or_note": "format."
+      },
+      {
+        "file": "derived/maintenance_candidates.csv",
+        "field": "deadline",
+        "classification": "NORMALIZATION",
+        "meaning": "optimizer.",
+        "datatype": "string/number/datetime",
+        "evidence_or_note": "format."
+      },
+      {
+        "file": "derived/maintenance_candidates.csv",
+        "field": "duration_min",
+        "classification": "NORMALIZATION",
+        "meaning": "optimizer.",
+        "datatype": "string/number/datetime",
+        "evidence_or_note": "format."
+      },
+      {
+        "file": "derived/maintenance_candidates.csv",
+        "field": "scenario_ref",
+        "classification": "NORMALIZATION",
+        "meaning": "optimizer.",
+        "datatype": "string/number/datetime",
+        "evidence_or_note": "format."
+      },
+      {
+        "file": "derived/urgency_features.csv",
+        "field": "request_ref",
+        "classification": "NORMALIZATION",
+        "meaning": "optimizer.",
+        "datatype": "string/number/datetime",
+        "evidence_or_note": "format."
+      },
+      {
+        "file": "derived/urgency_features.csv",
+        "field": "source_system",
+        "classification": "NORMALIZATION",
+        "meaning": "optimizer.",
+        "datatype": "string/number/datetime",
+        "evidence_or_note": "format."
+      },
+      {
+        "file": "derived/urgency_features.csv",
+        "field": "source_ref",
+        "classification": "NORMALIZATION",
+        "meaning": "optimizer.",
+        "datatype": "string/number/datetime",
+        "evidence_or_note": "format."
+      },
+      {
+        "file": "derived/urgency_features.csv",
+        "field": "days_to_deadline",
+        "classification": "NORMALIZATION",
+        "meaning": "optimizer.",
+        "datatype": "string/number/datetime",
+        "evidence_or_note": "format."
+      },
+      {
+        "file": "derived/urgency_features.csv",
+        "field": "age_days",
+        "classification": "NORMALIZATION",
+        "meaning": "optimizer.",
+        "datatype": "string/number/datetime",
+        "evidence_or_note": "format."
+      },
+      {
+        "file": "derived/urgency_features.csv",
+        "field": "urgency_score",
+        "classification": "NORMALIZATION",
+        "meaning": "optimizer.",
+        "datatype": "string/number/datetime",
+        "evidence_or_note": "format."
+      },
+      {
+        "file": "derived/resource_availability.csv",
+        "field": "resource_ref",
+        "classification": "NORMALIZATION",
+        "meaning": "optimizer.",
+        "datatype": "string/number/datetime",
+        "evidence_or_note": "format."
+      },
+      {
+        "file": "derived/resource_availability.csv",
+        "field": "department",
+        "classification": "NORMALIZATION",
+        "meaning": "optimizer.",
+        "datatype": "string/number/datetime",
+        "evidence_or_note": "format."
+      },
+      {
+        "file": "derived/resource_availability.csv",
+        "field": "section_ref",
+        "classification": "NORMALIZATION",
+        "meaning": "optimizer.",
+        "datatype": "string/number/datetime",
+        "evidence_or_note": "format."
+      },
+      {
+        "file": "derived/resource_availability.csv",
+        "field": "available_from",
+        "classification": "NORMALIZATION",
+        "meaning": "optimizer.",
+        "datatype": "string/number/datetime",
+        "evidence_or_note": "format."
+      },
+      {
+        "file": "derived/resource_availability.csv",
+        "field": "available_to",
+        "classification": "NORMALIZATION",
+        "meaning": "optimizer.",
+        "datatype": "string/number/datetime",
+        "evidence_or_note": "format."
+      },
+      {
+        "file": "derived/resource_availability.csv",
+        "field": "capability",
+        "classification": "NORMALIZATION",
+        "meaning": "optimizer.",
+        "datatype": "string/number/datetime",
+        "evidence_or_note": "format."
+      },
+      {
+        "file": "scenarios/scenario_ground_truth.csv",
+        "field": "scenario_ref",
+        "classification": "CONTROL",
+        "meaning": "Demo/test control data, not railway source data.",
+        "datatype": "string",
+        "evidence_or_note": "Prototype-only."
+      },
+      {
+        "file": "scenarios/scenario_ground_truth.csv",
+        "field": "title",
+        "classification": "CONTROL",
+        "meaning": "Demo/test control data, not railway source data.",
+        "datatype": "string",
+        "evidence_or_note": "Prototype-only."
+      },
+      {
+        "file": "scenarios/scenario_ground_truth.csv",
+        "field": "section_ref",
+        "classification": "CONTROL",
+        "meaning": "Demo/test control data, not railway source data.",
+        "datatype": "string",
+        "evidence_or_note": "Prototype-only."
+      },
+      {
+        "file": "scenarios/scenario_ground_truth.csv",
+        "field": "objective",
+        "classification": "CONTROL",
+        "meaning": "Demo/test control data, not railway source data.",
+        "datatype": "string",
+        "evidence_or_note": "Prototype-only."
+      },
+      {
+        "file": "scenarios/scenario_ground_truth.csv",
+        "field": "expected_behavior",
+        "classification": "CONTROL",
+        "meaning": "Demo/test control data, not railway source data.",
+        "datatype": "string",
+        "evidence_or_note": "Prototype-only."
+      },
+      {
+        "file": "scenarios/scenario_ground_truth.csv",
+        "field": "ground_truth_note",
+        "classification": "CONTROL",
+        "meaning": "Demo/test control data, not railway source data.",
+        "datatype": "string",
+        "evidence_or_note": "Prototype-only."
+      },
+      {
+        "file": "scenarios/scenario_inputs.csv",
+        "field": "scenario_ref",
+        "classification": "CONTROL",
+        "meaning": "Demo/test control data, not railway source data.",
+        "datatype": "string",
+        "evidence_or_note": "Prototype-only."
+      },
+      {
+        "file": "scenarios/scenario_inputs.csv",
+        "field": "request_ref",
+        "classification": "CONTROL",
+        "meaning": "Demo/test control data, not railway source data.",
+        "datatype": "string",
+        "evidence_or_note": "Prototype-only."
+      },
+      {
+        "file": "scenarios/scenario_inputs.csv",
+        "field": "rbs_ref",
+        "classification": "CONTROL",
+        "meaning": "Demo/test control data, not railway source data.",
+        "datatype": "string",
+        "evidence_or_note": "Prototype-only."
+      },
+      {
+        "file": "scenarios/scenario_inputs.csv",
+        "field": "role",
+        "classification": "CONTROL",
+        "meaning": "Demo/test control data, not railway source data.",
+        "datatype": "string",
+        "evidence_or_note": "Prototype-only."
+      },
+      {
+        "file": "scenarios/scenario_inputs.csv",
+        "field": "why_needed",
+        "classification": "CONTROL",
+        "meaning": "Demo/test control data, not railway source data.",
+        "datatype": "string",
+        "evidence_or_note": "Prototype-only."
+      },
+      {
+        "file": "scenarios/scenario4_baseline_plan.csv",
+        "field": "plan_ref",
+        "classification": "CONTROL",
+        "meaning": "Demo/test control data, not railway source data.",
+        "datatype": "string",
+        "evidence_or_note": "Prototype-only."
+      },
+      {
+        "file": "scenarios/scenario4_baseline_plan.csv",
+        "field": "request_ref",
+        "classification": "CONTROL",
+        "meaning": "Demo/test control data, not railway source data.",
+        "datatype": "string",
+        "evidence_or_note": "Prototype-only."
+      },
+      {
+        "file": "scenarios/scenario4_baseline_plan.csv",
+        "field": "department",
+        "classification": "CONTROL",
+        "meaning": "Demo/test control data, not railway source data.",
+        "datatype": "string",
+        "evidence_or_note": "Prototype-only."
+      },
+      {
+        "file": "scenarios/scenario4_baseline_plan.csv",
+        "field": "section_ref",
+        "classification": "CONTROL",
+        "meaning": "Demo/test control data, not railway source data.",
+        "datatype": "string",
+        "evidence_or_note": "Prototype-only."
+      },
+      {
+        "file": "scenarios/scenario4_baseline_plan.csv",
+        "field": "scheduled_start",
+        "classification": "CONTROL",
+        "meaning": "Demo/test control data, not railway source data.",
+        "datatype": "string",
+        "evidence_or_note": "Prototype-only."
+      },
+      {
+        "file": "scenarios/scenario4_baseline_plan.csv",
+        "field": "scheduled_end",
+        "classification": "CONTROL",
+        "meaning": "Demo/test control data, not railway source data.",
+        "datatype": "string",
+        "evidence_or_note": "Prototype-only."
+      },
+      {
+        "file": "scenarios/scenario4_baseline_plan.csv",
+        "field": "status",
+        "classification": "CONTROL",
+        "meaning": "Demo/test control data, not railway source data.",
+        "datatype": "string",
+        "evidence_or_note": "Prototype-only."
+      }
+    ]
+  },
+  "derived": {
+    "maintenanceCandidates": [
+      {
+        "request_ref": "REQ-001",
+        "department": "Engineering",
+        "source_system": "TMS",
+        "source_ref": "TMS-D001",
+        "section_ref": "SAAR-S03",
+        "location_km": 5.6,
+        "work_summary": "fracture",
+        "reported_at": "00:00",
+        "deadline": "23:59",
+        "duration_min": 120,
+        "scenario_ref": "S1"
+      },
+      {
+        "request_ref": "REQ-002",
+        "department": "S&T",
+        "source_system": "SMMS",
+        "source_ref": "SMMS-F001",
+        "section_ref": "SAAR-S03",
+        "location_km": 5.4,
+        "work_summary": "maintenance",
+        "reported_at": "11:20",
+        "deadline": "23:59",
+        "duration_min": 90,
+        "scenario_ref": "S1"
+      },
+      {
+        "request_ref": "REQ-003",
+        "department": "TRD",
+        "source_system": "TDMS",
+        "source_ref": "TDMS-F001",
+        "section_ref": "SAAR-S03",
+        "location_km": 6,
+        "work_summary": "maintenance",
+        "reported_at": "13:00",
+        "deadline": "23:59",
+        "duration_min": 150,
+        "scenario_ref": "S1"
+      },
+      {
+        "request_ref": "REQ-004",
+        "department": "Engineering",
+        "source_system": "TMS",
+        "source_ref": "TMS-D002",
+        "section_ref": "SAAR-S05",
+        "location_km": 3.4,
+        "work_summary": "attention",
+        "reported_at": "00:00",
+        "deadline": "18:30",
+        "duration_min": 90,
+        "scenario_ref": "S2"
+      },
+      {
+        "request_ref": "REQ-005",
+        "department": "S&T",
+        "source_system": "SMMS",
+        "source_ref": "SMMS-F002",
+        "section_ref": "SAAR-S05",
+        "location_km": 3,
+        "work_summary": "maintenance",
+        "reported_at": "09:40",
+        "deadline": "23:59",
+        "duration_min": 60,
+        "scenario_ref": "S2"
+      },
+      {
+        "request_ref": "REQ-006",
+        "department": "Engineering",
+        "source_system": "TMS",
+        "source_ref": "TMS-D003",
+        "section_ref": "SAAR-S02",
+        "location_km": 4.2,
+        "work_summary": "attention",
+        "reported_at": "00:00",
+        "deadline": "23:59",
+        "duration_min": 120,
+        "scenario_ref": "S3"
+      },
+      {
+        "request_ref": "REQ-007",
+        "department": "S&T",
+        "source_system": "SMMS",
+        "source_ref": "SMMS-F004",
+        "section_ref": "SAAR-S02",
+        "location_km": 5.7,
+        "work_summary": "maintenance",
+        "reported_at": "16:10",
+        "deadline": "23:59",
+        "duration_min": 60,
+        "scenario_ref": "S3"
+      },
+      {
+        "request_ref": "REQ-008",
+        "department": "S&T",
+        "source_system": "SMMS",
+        "source_ref": "SMMS-F003",
+        "section_ref": "SAAR-S04",
+        "location_km": 4.9,
+        "work_summary": "maintenance",
+        "reported_at": "14:10",
+        "deadline": "23:59",
+        "duration_min": 90,
+        "scenario_ref": "S4"
+      },
+      {
+        "request_ref": "REQ-009",
+        "department": "Engineering",
+        "source_system": "TMS",
+        "source_ref": "TMS-D005",
+        "section_ref": "SAAR-S04",
+        "location_km": 2.7,
+        "work_summary": "maintenance",
+        "reported_at": "00:00",
+        "deadline": "23:59",
+        "duration_min": 120,
+        "scenario_ref": "S4"
+      },
+      {
+        "request_ref": "REQ-010",
+        "department": "TRD",
+        "source_system": "TDMS",
+        "source_ref": "TDMS-F003",
+        "section_ref": "SAAR-S04",
+        "location_km": 5.2,
+        "work_summary": "maintenance",
+        "reported_at": "10:45",
+        "deadline": "23:59",
+        "duration_min": 90,
+        "scenario_ref": "S4"
+      },
+      {
+        "request_ref": "REQ-011",
+        "department": "Engineering",
+        "source_system": "TMS",
+        "source_ref": "TMS-D004",
+        "section_ref": "SAAR-S03",
+        "location_km": 9.8,
+        "work_summary": "attention",
+        "reported_at": "00:00",
+        "deadline": "23:59",
+        "duration_min": 90,
+        "scenario_ref": "BG"
+      },
+      {
+        "request_ref": "REQ-012",
+        "department": "Engineering",
+        "source_system": "TMS",
+        "source_ref": "TMS-D006",
+        "section_ref": "SAAR-S06",
+        "location_km": 4.8,
+        "work_summary": "attention",
+        "reported_at": "00:00",
+        "deadline": "23:59",
+        "duration_min": 90,
+        "scenario_ref": "BG"
+      },
+      {
+        "request_ref": "REQ-013",
+        "department": "Engineering",
+        "source_system": "TMS",
+        "source_ref": "TMS-D007",
+        "section_ref": "SAAR-S01",
+        "location_km": 5.1,
+        "work_summary": "attention",
+        "reported_at": "00:00",
+        "deadline": "23:59",
+        "duration_min": 90,
+        "scenario_ref": "BG"
+      },
+      {
+        "request_ref": "REQ-014",
+        "department": "Engineering",
+        "source_system": "TMS",
+        "source_ref": "TMS-D008",
+        "section_ref": "SAAR-S07",
+        "location_km": 2.3,
+        "work_summary": "attention",
+        "reported_at": "00:00",
+        "deadline": "23:59",
+        "duration_min": 60,
+        "scenario_ref": "BG"
+      },
+      {
+        "request_ref": "REQ-015",
+        "department": "Engineering",
+        "source_system": "TMS",
+        "source_ref": "TMS-D009",
+        "section_ref": "SAAR-S02",
+        "location_km": 6.1,
+        "work_summary": "attention",
+        "reported_at": "00:00",
+        "deadline": "23:59",
+        "duration_min": 60,
+        "scenario_ref": "BG"
+      },
+      {
+        "request_ref": "REQ-016",
+        "department": "Engineering",
+        "source_system": "TMS",
+        "source_ref": "TMS-D010",
+        "section_ref": "SAAR-S05",
+        "location_km": 7.3,
+        "work_summary": "attention",
+        "reported_at": "00:00",
+        "deadline": "23:59",
+        "duration_min": 60,
+        "scenario_ref": "BG"
+      },
+      {
+        "request_ref": "REQ-017",
+        "department": "Engineering",
+        "source_system": "TMS",
+        "source_ref": "TMS-D011",
+        "section_ref": "SAAR-S01",
+        "location_km": 8.2,
+        "work_summary": "attention",
+        "reported_at": "00:00",
+        "deadline": "23:59",
+        "duration_min": 90,
+        "scenario_ref": "BG"
+      },
+      {
+        "request_ref": "REQ-018",
+        "department": "Engineering",
+        "source_system": "TMS",
+        "source_ref": "TMS-D012",
+        "section_ref": "SAAR-S06",
+        "location_km": 2.1,
+        "work_summary": "attention",
+        "reported_at": "00:00",
+        "deadline": "23:59",
+        "duration_min": 60,
+        "scenario_ref": "BG"
+      },
+      {
+        "request_ref": "REQ-019",
+        "department": "Engineering",
+        "source_system": "TMS",
+        "source_ref": "TMS-D013",
+        "section_ref": "SAAR-S04",
+        "location_km": 5.6,
+        "work_summary": "attention",
+        "reported_at": "00:00",
+        "deadline": "23:59",
+        "duration_min": 60,
+        "scenario_ref": "BG"
+      },
+      {
+        "request_ref": "REQ-020",
+        "department": "Engineering",
+        "source_system": "TMS",
+        "source_ref": "TMS-D014",
+        "section_ref": "SAAR-S07",
+        "location_km": 4.7,
+        "work_summary": "attention",
+        "reported_at": "00:00",
+        "deadline": "23:59",
+        "duration_min": 60,
+        "scenario_ref": "BG"
+      }
+    ],
+    "urgencyFeatures": [
+      {
+        "request_ref": "REQ-001",
+        "source_system": "TMS",
+        "source_ref": "TMS-D001",
+        "days_to_deadline": 3,
+        "age_days": 7,
+        "urgency_score": 100
+      },
+      {
+        "request_ref": "REQ-002",
+        "source_system": "SMMS",
+        "source_ref": "SMMS-F001",
+        "days_to_deadline": 4,
+        "age_days": 5.53,
+        "urgency_score": 86.3
+      },
+      {
+        "request_ref": "REQ-003",
+        "source_system": "TDMS",
+        "source_ref": "TDMS-F001",
+        "days_to_deadline": 4,
+        "age_days": 5.46,
+        "urgency_score": 51.3
+      },
+      {
+        "request_ref": "REQ-004",
+        "source_system": "TMS",
+        "source_ref": "TMS-D002",
+        "days_to_deadline": 2.77,
+        "age_days": 6,
+        "urgency_score": 80.3
+      },
+      {
+        "request_ref": "REQ-005",
+        "source_system": "SMMS",
+        "source_ref": "SMMS-F002",
+        "days_to_deadline": 10,
+        "age_days": 3.6,
+        "urgency_score": 32.2
+      },
+      {
+        "request_ref": "REQ-006",
+        "source_system": "TMS",
+        "source_ref": "TMS-D003",
+        "days_to_deadline": 5,
+        "age_days": 11,
+        "urgency_score": 71.6
+      },
+      {
+        "request_ref": "REQ-007",
+        "source_system": "SMMS",
+        "source_ref": "SMMS-F004",
+        "days_to_deadline": 6,
+        "age_days": 1.33,
+        "urgency_score": 42.8
+      },
+      {
+        "request_ref": "REQ-008",
+        "source_system": "SMMS",
+        "source_ref": "SMMS-F003",
+        "days_to_deadline": 3,
+        "age_days": 2.41,
+        "urgency_score": 87.4
+      },
+      {
+        "request_ref": "REQ-009",
+        "source_system": "TMS",
+        "source_ref": "TMS-D005",
+        "days_to_deadline": 6,
+        "age_days": 4,
+        "urgency_score": 44.4
+      },
+      {
+        "request_ref": "REQ-010",
+        "source_system": "TDMS",
+        "source_ref": "TDMS-F003",
+        "days_to_deadline": 7,
+        "age_days": 2.55,
+        "urgency_score": 40.5
+      },
+      {
+        "request_ref": "REQ-011",
+        "source_system": "TMS",
+        "source_ref": "TMS-D004",
+        "days_to_deadline": 15,
+        "age_days": 5,
+        "urgency_score": 38
+      },
+      {
+        "request_ref": "REQ-012",
+        "source_system": "TMS",
+        "source_ref": "TMS-D006",
+        "days_to_deadline": 18,
+        "age_days": 3,
+        "urgency_score": 36.8
+      },
+      {
+        "request_ref": "REQ-013",
+        "source_system": "TMS",
+        "source_ref": "TMS-D007",
+        "days_to_deadline": 16,
+        "age_days": 2,
+        "urgency_score": 36.2
+      },
+      {
+        "request_ref": "REQ-014",
+        "source_system": "TMS",
+        "source_ref": "TMS-D008",
+        "days_to_deadline": 30,
+        "age_days": 33,
+        "urgency_score": 50
+      },
+      {
+        "request_ref": "REQ-015",
+        "source_system": "TMS",
+        "source_ref": "TMS-D009",
+        "days_to_deadline": 28,
+        "age_days": 31,
+        "urgency_score": 50
+      },
+      {
+        "request_ref": "REQ-016",
+        "source_system": "TMS",
+        "source_ref": "TMS-D010",
+        "days_to_deadline": 33,
+        "age_days": 30,
+        "urgency_score": 50
+      },
+      {
+        "request_ref": "REQ-017",
+        "source_system": "TMS",
+        "source_ref": "TMS-D011",
+        "days_to_deadline": 25,
+        "age_days": 29,
+        "urgency_score": 50
+      },
+      {
+        "request_ref": "REQ-018",
+        "source_system": "TMS",
+        "source_ref": "TMS-D012",
+        "days_to_deadline": 31,
+        "age_days": 28,
+        "urgency_score": 50
+      },
+      {
+        "request_ref": "REQ-019",
+        "source_system": "TMS",
+        "source_ref": "TMS-D013",
+        "days_to_deadline": 35,
+        "age_days": 27,
+        "urgency_score": 50
+      },
+      {
+        "request_ref": "REQ-020",
+        "source_system": "TMS",
+        "source_ref": "TMS-D014",
+        "days_to_deadline": 36,
+        "age_days": 26,
+        "urgency_score": 50
+      }
+    ],
+    "resourceAvailability": [
+      {
+        "resource_ref": "RES-ENG-01",
+        "department": "Engineering",
+        "section_ref": "SAAR-S03",
+        "available_from": "21:30",
+        "available_to": "02:30",
+        "capability": "work"
+      },
+      {
+        "resource_ref": "RES-SNT-01",
+        "department": "S&T",
+        "section_ref": "SAAR-S03",
+        "available_from": "22:00",
+        "available_to": "01:30",
+        "capability": "work"
+      },
+      {
+        "resource_ref": "RES-TRD-01",
+        "department": "TRD",
+        "section_ref": "SAAR-S03",
+        "available_from": "22:00",
+        "available_to": "02:00",
+        "capability": "work"
+      },
+      {
+        "resource_ref": "RES-ENG-02",
+        "department": "Engineering",
+        "section_ref": "SAAR-S05",
+        "available_from": "17:00",
+        "available_to": "23:30",
+        "capability": "work"
+      },
+      {
+        "resource_ref": "RES-SNT-02",
+        "department": "S&T",
+        "section_ref": "SAAR-S05",
+        "available_from": "20:30",
+        "available_to": "00:30",
+        "capability": "work"
+      },
+      {
+        "resource_ref": "RES-ENG-03",
+        "department": "Engineering",
+        "section_ref": "SAAR-S02",
+        "available_from": "21:30",
+        "available_to": "00:30",
+        "capability": "work"
+      },
+      {
+        "resource_ref": "RES-SNT-03",
+        "department": "S&T",
+        "section_ref": "SAAR-S02",
+        "available_from": "22:30",
+        "available_to": "01:00",
+        "capability": "work"
+      },
+      {
+        "resource_ref": "RES-ENG-04",
+        "department": "Engineering",
+        "section_ref": "SAAR-S04",
+        "available_from": "23:00",
+        "available_to": "03:00",
+        "capability": "work"
+      },
+      {
+        "resource_ref": "RES-SNT-04",
+        "department": "S&T",
+        "section_ref": "SAAR-S04",
+        "available_from": "22:00",
+        "available_to": "01:30",
+        "capability": "work"
+      },
+      {
+        "resource_ref": "RES-TRD-04",
+        "department": "TRD",
+        "section_ref": "SAAR-S04",
+        "available_from": "23:00",
+        "available_to": "02:30",
+        "capability": "work"
+      }
+    ]
+  },
+  "source": {
+    "occupancyIntervals": [
+      {
+        "train_ref": "SYN-TR-0101",
+        "service_type": "Passenger",
+        "section_ref": "SAAR-S01",
+        "entry_time": "06:40:00",
+        "exit_time": "06:55:00"
+      },
+      {
+        "train_ref": "SYN-TR-0102",
+        "service_type": "Freight",
+        "section_ref": "SAAR-S01",
+        "entry_time": "09:20:00",
+        "exit_time": "09:35:00"
+      },
+      {
+        "train_ref": "SYN-TR-0103",
+        "service_type": "Passenger",
+        "section_ref": "SAAR-S01",
+        "entry_time": "18:10:00",
+        "exit_time": "18:30:00"
+      },
+      {
+        "train_ref": "SYN-TR-0104",
+        "service_type": "Freight",
+        "section_ref": "SAAR-S01",
+        "entry_time": "21:30:00",
+        "exit_time": "21:45:00"
+      },
+      {
+        "train_ref": "SYN-TR-0201",
+        "service_type": "Passenger",
+        "section_ref": "SAAR-S02",
+        "entry_time": "05:50:00",
+        "exit_time": "06:05:00"
+      },
+      {
+        "train_ref": "SYN-TR-0202",
+        "service_type": "Freight",
+        "section_ref": "SAAR-S02",
+        "entry_time": "10:30:00",
+        "exit_time": "10:45:00"
+      },
+      {
+        "train_ref": "SYN-TR-0203",
+        "service_type": "Passenger",
+        "section_ref": "SAAR-S02",
+        "entry_time": "20:00:00",
+        "exit_time": "20:20:00"
+      },
+      {
+        "train_ref": "SYN-TR-0204",
+        "service_type": "Freight",
+        "section_ref": "SAAR-S02",
+        "entry_time": "22:00:00",
+        "exit_time": "22:20:00"
+      },
+      {
+        "train_ref": "SYN-TR-0301",
+        "service_type": "Passenger",
+        "section_ref": "SAAR-S03",
+        "entry_time": "07:10:00",
+        "exit_time": "07:30:00"
+      },
+      {
+        "train_ref": "SYN-TR-0302",
+        "service_type": "Freight",
+        "section_ref": "SAAR-S03",
+        "entry_time": "12:15:00",
+        "exit_time": "12:35:00"
+      },
+      {
+        "train_ref": "SYN-TR-0303",
+        "service_type": "Passenger",
+        "section_ref": "SAAR-S03",
+        "entry_time": "18:20:00",
+        "exit_time": "18:40:00"
+      },
+      {
+        "train_ref": "SYN-TR-0304",
+        "service_type": "Freight",
+        "section_ref": "SAAR-S03",
+        "entry_time": "20:45:00",
+        "exit_time": "21:05:00"
+      },
+      {
+        "train_ref": "SYN-TR-0305",
+        "service_type": "Passenger",
+        "section_ref": "SAAR-S03",
+        "entry_time": "02:30:00",
+        "exit_time": "02:50:00"
+      },
+      {
+        "train_ref": "SYN-TR-0401",
+        "service_type": "Passenger",
+        "section_ref": "SAAR-S04",
+        "entry_time": "07:40:00",
+        "exit_time": "08:00:00"
+      },
+      {
+        "train_ref": "SYN-TR-0402",
+        "service_type": "Freight",
+        "section_ref": "SAAR-S04",
+        "entry_time": "13:20:00",
+        "exit_time": "13:40:00"
+      },
+      {
+        "train_ref": "SYN-TR-0403",
+        "service_type": "Passenger",
+        "section_ref": "SAAR-S04",
+        "entry_time": "20:30:00",
+        "exit_time": "20:50:00"
+      },
+      {
+        "train_ref": "SYN-TR-0404",
+        "service_type": "Freight",
+        "section_ref": "SAAR-S04",
+        "entry_time": "23:00:00",
+        "exit_time": "23:20:00"
+      },
+      {
+        "train_ref": "SYN-TR-0405",
+        "service_type": "Passenger",
+        "section_ref": "SAAR-S04",
+        "entry_time": "01:30:00",
+        "exit_time": "01:50:00"
+      },
+      {
+        "train_ref": "SYN-TR-0501",
+        "service_type": "Passenger",
+        "section_ref": "SAAR-S05",
+        "entry_time": "06:30:00",
+        "exit_time": "06:50:00"
+      },
+      {
+        "train_ref": "SYN-TR-0502",
+        "service_type": "Freight",
+        "section_ref": "SAAR-S05",
+        "entry_time": "09:00:00",
+        "exit_time": "09:20:00"
+      },
+      {
+        "train_ref": "SYN-TR-0503",
+        "service_type": "Passenger",
+        "section_ref": "SAAR-S05",
+        "entry_time": "17:45:00",
+        "exit_time": "18:05:00"
+      },
+      {
+        "train_ref": "SYN-TR-0504",
+        "service_type": "Freight",
+        "section_ref": "SAAR-S05",
+        "entry_time": "19:15:00",
+        "exit_time": "19:40:00"
+      },
+      {
+        "train_ref": "SYN-TR-0505",
+        "service_type": "Passenger",
+        "section_ref": "SAAR-S05",
+        "entry_time": "21:00:00",
+        "exit_time": "21:25:00"
+      },
+      {
+        "train_ref": "SYN-TR-0506",
+        "service_type": "Freight",
+        "section_ref": "SAAR-S05",
+        "entry_time": "22:15:00",
+        "exit_time": "22:35:00"
+      },
+      {
+        "train_ref": "SYN-TR-0601",
+        "service_type": "Passenger",
+        "section_ref": "SAAR-S06",
+        "entry_time": "07:00:00",
+        "exit_time": "07:20:00"
+      },
+      {
+        "train_ref": "SYN-TR-0602",
+        "service_type": "Freight",
+        "section_ref": "SAAR-S06",
+        "entry_time": "11:30:00",
+        "exit_time": "11:50:00"
+      },
+      {
+        "train_ref": "SYN-TR-0603",
+        "service_type": "Passenger",
+        "section_ref": "SAAR-S06",
+        "entry_time": "18:30:00",
+        "exit_time": "18:50:00"
+      },
+      {
+        "train_ref": "SYN-TR-0604",
+        "service_type": "Freight",
+        "section_ref": "SAAR-S06",
+        "entry_time": "22:30:00",
+        "exit_time": "22:50:00"
+      },
+      {
+        "train_ref": "SYN-TR-0701",
+        "service_type": "Passenger",
+        "section_ref": "SAAR-S07",
+        "entry_time": "08:10:00",
+        "exit_time": "08:25:00"
+      },
+      {
+        "train_ref": "SYN-TR-0702",
+        "service_type": "Freight",
+        "section_ref": "SAAR-S07",
+        "entry_time": "14:20:00",
+        "exit_time": "14:35:00"
+      },
+      {
+        "train_ref": "SYN-TR-0703",
+        "service_type": "Passenger",
+        "section_ref": "SAAR-S07",
+        "entry_time": "19:40:00",
+        "exit_time": "20:00:00"
+      },
+      {
+        "train_ref": "SYN-TR-0704",
+        "service_type": "Freight",
+        "section_ref": "SAAR-S07",
+        "entry_time": "23:30:00",
+        "exit_time": "23:45:00"
+      },
+      {
+        "train_ref": "SYN-TR-S04-1",
+        "service_type": "Passenger",
+        "section_ref": "SAAR-S04",
+        "entry_time": "21:30:00",
+        "exit_time": "21:50:00"
+      },
+      {
+        "train_ref": "SYN-TR-S04-2",
+        "service_type": "Freight",
+        "section_ref": "SAAR-S04",
+        "entry_time": "23:15:00",
+        "exit_time": "23:35:00"
+      },
+      {
+        "train_ref": "SYN-TR-S04-3",
+        "service_type": "Freight",
+        "section_ref": "SAAR-S04",
+        "entry_time": "02:10:00",
+        "exit_time": "02:30:00"
+      }
+    ],
+    "existingApprovedBlocks": [
+      {
+        "demand_ref": "RBS-E001",
+        "department": "Engineering",
+        "section_ref": "SAAR-S04",
+        "requested_start": "23:30",
+        "requested_end": "01:30",
+        "status": "Approved",
+        "work_summary": "work"
+      }
+    ],
+    "rbsDemands": [
+      {
+        "demand_ref": "RBS-D001",
+        "department": "Engineering",
+        "section_ref": "SAAR-S03",
+        "requested_start": "22:00",
+        "requested_end": "01:00",
+        "status": "Draft",
+        "work_summary": "maintenance"
+      },
+      {
+        "demand_ref": "RBS-D002",
+        "department": "S&T",
+        "section_ref": "SAAR-S03",
+        "requested_start": "22:30",
+        "requested_end": "00:30",
+        "status": "Draft",
+        "work_summary": "maintenance"
+      },
+      {
+        "demand_ref": "RBS-D003",
+        "department": "TRD",
+        "section_ref": "SAAR-S03",
+        "requested_start": "22:15",
+        "requested_end": "01:15",
+        "status": "Draft",
+        "work_summary": "maintenance"
+      },
+      {
+        "demand_ref": "RBS-D004",
+        "department": "Engineering",
+        "section_ref": "SAAR-S05",
+        "requested_start": "17:30",
+        "requested_end": "20:00",
+        "status": "Draft",
+        "work_summary": "maintenance"
+      },
+      {
+        "demand_ref": "RBS-D005",
+        "department": "S&T",
+        "section_ref": "SAAR-S05",
+        "requested_start": "20:00",
+        "requested_end": "21:00",
+        "status": "Draft",
+        "work_summary": "maintenance"
+      },
+      {
+        "demand_ref": "RBS-D006",
+        "department": "Engineering",
+        "section_ref": "SAAR-S02",
+        "requested_start": "22:00",
+        "requested_end": "00:00",
+        "status": "Draft",
+        "work_summary": "maintenance"
+      },
+      {
+        "demand_ref": "RBS-D007",
+        "department": "S&T",
+        "section_ref": "SAAR-S04",
+        "requested_start": "22:30",
+        "requested_end": "00:00",
+        "status": "Draft",
+        "work_summary": "maintenance"
+      }
+    ],
+    "tmsDefects": [
+      {
+        "defect_ref": "TMS-D001",
+        "asset_ref": "TMS-SYN-03-01",
+        "section_ref": "SAAR-S03",
+        "location_km": 5.6,
+        "detected_on": "2026-09-24",
+        "finding_summary": "fracture",
+        "status": "Open",
+        "target_date": "2026-10-03"
+      },
+      {
+        "defect_ref": "TMS-D002",
+        "asset_ref": "TMS-SYN-05-02",
+        "section_ref": "SAAR-S05",
+        "location_km": 3.4,
+        "detected_on": "2026-09-25",
+        "finding_summary": "attention",
+        "status": "Open",
+        "target_date": "2026-10-08"
+      },
+      {
+        "defect_ref": "TMS-D003",
+        "asset_ref": "TMS-SYN-02-01",
+        "section_ref": "SAAR-S02",
+        "location_km": 4.2,
+        "detected_on": "2026-09-20",
+        "finding_summary": "attention",
+        "status": "Open",
+        "target_date": "2026-10-12"
+      },
+      {
+        "defect_ref": "TMS-D004",
+        "asset_ref": "TMS-SYN-03-03",
+        "section_ref": "SAAR-S03",
+        "location_km": 9.8,
+        "detected_on": "2026-09-26",
+        "finding_summary": "attention",
+        "status": "Open",
+        "target_date": "2026-10-15"
+      },
+      {
+        "defect_ref": "TMS-D005",
+        "asset_ref": "TMS-SYN-04-01",
+        "section_ref": "SAAR-S04",
+        "location_km": 2.7,
+        "detected_on": "2026-09-27",
+        "finding_summary": "attention",
+        "status": "Open",
+        "target_date": "2026-10-20"
+      },
+      {
+        "defect_ref": "TMS-D006",
+        "asset_ref": "TMS-SYN-06-02",
+        "section_ref": "SAAR-S06",
+        "location_km": 4.8,
+        "detected_on": "2026-09-28",
+        "finding_summary": "attention",
+        "status": "Open",
+        "target_date": "2026-10-18"
+      },
+      {
+        "defect_ref": "TMS-D007",
+        "asset_ref": "TMS-SYN-01-01",
+        "section_ref": "SAAR-S01",
+        "location_km": 5.1,
+        "detected_on": "2026-09-29",
+        "finding_summary": "attention",
+        "status": "Open",
+        "target_date": "2026-10-16"
+      },
+      {
+        "defect_ref": "TMS-D008",
+        "asset_ref": "TMS-SYN-07-02",
+        "section_ref": "SAAR-S07",
+        "location_km": 2.3,
+        "detected_on": "2026-08-29",
+        "finding_summary": "attention",
+        "status": "Open",
+        "target_date": "2026-10-30"
+      },
+      {
+        "defect_ref": "TMS-D009",
+        "asset_ref": "TMS-SYN-02-02",
+        "section_ref": "SAAR-S02",
+        "location_km": 6.1,
+        "detected_on": "2026-08-31",
+        "finding_summary": "attention",
+        "status": "Open",
+        "target_date": "2026-10-28"
+      },
+      {
+        "defect_ref": "TMS-D010",
+        "asset_ref": "TMS-SYN-05-01",
+        "section_ref": "SAAR-S05",
+        "location_km": 7.3,
+        "detected_on": "2026-09-01",
+        "finding_summary": "attention",
+        "status": "Open",
+        "target_date": "2026-11-02"
+      },
+      {
+        "defect_ref": "TMS-D011",
+        "asset_ref": "TMS-SYN-01-03",
+        "section_ref": "SAAR-S01",
+        "location_km": 8.2,
+        "detected_on": "2026-09-02",
+        "finding_summary": "attention",
+        "status": "Open",
+        "target_date": "2026-10-25"
+      },
+      {
+        "defect_ref": "TMS-D012",
+        "asset_ref": "TMS-SYN-06-01",
+        "section_ref": "SAAR-S06",
+        "location_km": 2.1,
+        "detected_on": "2026-09-03",
+        "finding_summary": "attention",
+        "status": "Open",
+        "target_date": "2026-10-31"
+      },
+      {
+        "defect_ref": "TMS-D013",
+        "asset_ref": "TMS-SYN-04-02",
+        "section_ref": "SAAR-S04",
+        "location_km": 5.6,
+        "detected_on": "2026-09-04",
+        "finding_summary": "attention",
+        "status": "Open",
+        "target_date": "2026-11-04"
+      },
+      {
+        "defect_ref": "TMS-D014",
+        "asset_ref": "TMS-SYN-07-01",
+        "section_ref": "SAAR-S07",
+        "location_km": 4.7,
+        "detected_on": "2026-09-05",
+        "finding_summary": "attention",
+        "status": "Open",
+        "target_date": "2026-11-05"
+      }
+    ],
+    "smmsFailures": [
+      {
+        "failure_ref": "SMMS-F001",
+        "asset_code": "SMMS-SYN-03-02",
+        "Gear Name/Number": "G-032",
+        "failure_time": "11:20",
+        "status": "Pending",
+        "section_ref": "SAAR-S03",
+        "location_km": 5.4
+      },
+      {
+        "failure_ref": "SMMS-F002",
+        "asset_code": "SMMS-SYN-05-02",
+        "Gear Name/Number": "G-052",
+        "failure_time": "09:40",
+        "status": "Pending",
+        "section_ref": "SAAR-S05",
+        "location_km": 3
+      },
+      {
+        "failure_ref": "SMMS-F003",
+        "asset_code": "SMMS-SYN-04-02",
+        "Gear Name/Number": "G-042",
+        "failure_time": "14:10",
+        "status": "Pending",
+        "section_ref": "SAAR-S04",
+        "location_km": 4.9
+      },
+      {
+        "failure_ref": "SMMS-F004",
+        "asset_code": "SMMS-SYN-02-03",
+        "Gear Name/Number": "G-023",
+        "failure_time": "16:10",
+        "status": "Pending",
+        "section_ref": "SAAR-S02",
+        "location_km": 5.7
+      },
+      {
+        "failure_ref": "SMMS-F005",
+        "asset_code": "SMMS-SYN-06-02",
+        "Gear Name/Number": "G-062",
+        "failure_time": "08:30",
+        "status": "Pending",
+        "section_ref": "SAAR-S06",
+        "location_km": 3.2
+      }
+    ],
+    "tdmsFailures": [
+      {
+        "failure_ref": "TDMS-F001",
+        "asset_ref": "TDMS-SYN-03-01",
+        "asset_type": "Mast/Portal",
+        "failure_time": "13:00",
+        "status": "Pending",
+        "section_ref": "SAAR-S03",
+        "location_km": 6,
+        "finding_summary": "attention"
+      },
+      {
+        "failure_ref": "TDMS-F002",
+        "asset_ref": "TDMS-SYN-05-01",
+        "asset_type": "Mast/Portal",
+        "failure_time": "15:20",
+        "status": "Pending",
+        "section_ref": "SAAR-S05",
+        "location_km": 3.8,
+        "finding_summary": "attention"
+      },
+      {
+        "failure_ref": "TDMS-F003",
+        "asset_ref": "TDMS-SYN-04-03",
+        "asset_type": "Insulator",
+        "failure_time": "10:45",
+        "status": "Pending",
+        "section_ref": "SAAR-S04",
+        "location_km": 5.2,
+        "finding_summary": "maintenance"
+      },
+      {
+        "failure_ref": "TDMS-F004",
+        "asset_ref": "TDMS-SYN-02-02",
+        "asset_type": "Assembly",
+        "failure_time": "12:10",
+        "status": "Pending",
+        "section_ref": "SAAR-S02",
+        "location_km": 4.5,
+        "finding_summary": "attention"
+      }
+    ]
+  },
+  "scenarios": {
+    "inputs": [
+      {
+        "scenario_ref": "S1",
+        "request_ref": "REQ-001",
+        "rbs_ref": "RBS-D001",
+        "role": "demand",
+        "why_needed": "temporally"
+      },
+      {
+        "scenario_ref": "S1",
+        "request_ref": "REQ-002",
+        "rbs_ref": "RBS-D002",
+        "role": "demand",
+        "why_needed": "temporally"
+      },
+      {
+        "scenario_ref": "S1",
+        "request_ref": "REQ-003",
+        "rbs_ref": "RBS-D003",
+        "role": "demand",
+        "why_needed": "temporally"
+      },
+      {
+        "scenario_ref": "S2",
+        "request_ref": "REQ-004",
+        "rbs_ref": "RBS-D004",
+        "role": "candidate",
+        "why_needed": "dense"
+      },
+      {
+        "scenario_ref": "S2",
+        "request_ref": "REQ-005",
+        "rbs_ref": "RBS-D005",
+        "role": "candidate",
+        "why_needed": "window"
+      },
+      {
+        "scenario_ref": "S3",
+        "request_ref": "REQ-006",
+        "rbs_ref": "RBS-D006",
+        "role": "candidate",
+        "why_needed": "limited"
+      },
+      {
+        "scenario_ref": "S3",
+        "request_ref": "REQ-007",
+        "rbs_ref": "candidate",
+        "role": "constraints",
+        "why_needed": ""
+      },
+      {
+        "scenario_ref": "S4",
+        "request_ref": "REQ-008",
+        "rbs_ref": "what-if",
+        "role": "generated",
+        "why_needed": ""
+      },
+      {
+        "scenario_ref": "S4",
+        "request_ref": "REQ-009",
+        "rbs_ref": "RBS-E001",
+        "role": "work",
+        "why_needed": "emergency"
+      },
+      {
+        "scenario_ref": "S4",
+        "request_ref": "REQ-010",
+        "rbs_ref": "candidate",
+        "role": "coordination",
+        "why_needed": ""
+      }
+    ],
+    "groundTruth": [
+      {
+        "scenario_ref": "S1",
+        "title": "window",
+        "section_ref": "SAAR-S03",
+        "objective": "feasible.",
+        "expected_behavior": "occupancy.",
+        "ground_truth_note": "window)."
+      },
+      {
+        "scenario_ref": "S2",
+        "title": "disruption",
+        "section_ref": "SAAR-S05",
+        "objective": "conflict.",
+        "expected_behavior": "window.",
+        "ground_truth_note": "deadlines."
+      },
+      {
+        "scenario_ref": "S3",
+        "title": "conflict",
+        "section_ref": "SAAR-S02",
+        "objective": "respected.",
+        "expected_behavior": "plan.",
+        "ground_truth_note": "such."
+      },
+      {
+        "scenario_ref": "S4",
+        "title": "reoptimization",
+        "section_ref": "SAAR-S04",
+        "objective": "disruption.",
+        "expected_behavior": "constraints.",
+        "ground_truth_note": "Compare before/after plan delta, not a hardcoded request-ID-specific response."
+      }
+    ],
+    "scenario4BaselinePlan": [
+      {
+        "plan_ref": "PLAN-S4-BASE",
+        "request_ref": "REQ-009",
+        "department": "Engineering",
+        "section_ref": "SAAR-S04",
+        "scheduled_start": "23:30",
+        "scheduled_end": "01:30",
+        "status": "approved-existing"
+      },
+      {
+        "plan_ref": "PLAN-S4-BASE",
+        "request_ref": "REQ-010",
+        "department": "TRD",
+        "section_ref": "SAAR-S04",
+        "scheduled_start": "01:30",
+        "scheduled_end": "03:00",
+        "status": "approved-existing"
+      }
+    ]
+  }
+}

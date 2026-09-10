@@ -1,0 +1,9 @@
+station_id,station_name,station_role,latitude,longitude
+SAAR-ST01,Saarpur Jn,junction,23.11,78.42
+SAAR-ST02,Madhavpur,station,23.145,78.485
+SAAR-ST03,Keshavganj,station,23.175,78.535
+SAAR-ST04,Nandipur,station,23.23,78.61
+SAAR-ST05,Devgarh,station,23.265,78.665
+SAAR-ST06,Rampur,station,23.315,78.725
+SAAR-ST07,Shivnagar,station,23.35,78.775
+SAAR-ST08,Antim Nagar,terminus,23.38,78.825

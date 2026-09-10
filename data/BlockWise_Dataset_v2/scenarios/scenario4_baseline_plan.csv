@@ -1,0 +1,3 @@
+plan_ref,request_ref,department,section_ref,scheduled_start,scheduled_end,status
+PLAN-S4-BASE,REQ-009,Engineering,SAAR-S04,2026-10-01 23:30,2026-10-02 01:30,approved-existing
+PLAN-S4-BASE,REQ-010,TRD,SAAR-S04,2026-10-02 01:30,2026-10-02 03:00,approved-existing

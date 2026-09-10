@@ -1,0 +1,37 @@
+inspection_ref,section_ref,location_km,inspection_date,inspection_type,finding_summary
+TMS-INSP-001,SAAR-S01,1.0,2026-08-01,Foot Patrol,No exception
+TMS-INSP-002,SAAR-S02,2.13,2026-08-02,Push Trolley,Minor observation
+TMS-INSP-003,SAAR-S03,3.26,2026-08-03,Motor Trolley,Attention required
+TMS-INSP-004,SAAR-S04,4.39,2026-08-04,TRC,No exception
+TMS-INSP-005,SAAR-S05,5.52,2026-08-05,USFD,No exception
+TMS-INSP-006,SAAR-S06,6.65,2026-08-06,Foot Patrol,Minor observation
+TMS-INSP-007,SAAR-S07,2.48,2026-08-07,Push Trolley,Attention required
+TMS-INSP-008,SAAR-S01,8.91,2026-08-08,Motor Trolley,No exception
+TMS-INSP-009,SAAR-S02,1.94,2026-08-09,TRC,No exception
+TMS-INSP-010,SAAR-S03,11.17,2026-08-10,USFD,Minor observation
+TMS-INSP-011,SAAR-S04,4.7,2026-08-11,Foot Patrol,Attention required
+TMS-INSP-012,SAAR-S05,3.23,2026-08-12,Push Trolley,No exception
+TMS-INSP-013,SAAR-S06,1.16,2026-08-13,Motor Trolley,No exception
+TMS-INSP-014,SAAR-S07,5.09,2026-08-14,TRC,Minor observation
+TMS-INSP-015,SAAR-S01,5.42,2026-08-15,USFD,Attention required
+TMS-INSP-016,SAAR-S02,1.75,2026-08-16,Foot Patrol,No exception
+TMS-INSP-017,SAAR-S03,5.28,2026-08-17,Push Trolley,No exception
+TMS-INSP-018,SAAR-S04,5.01,2026-08-18,Motor Trolley,Minor observation
+TMS-INSP-019,SAAR-S05,11.14,2026-08-19,TRC,Attention required
+TMS-INSP-020,SAAR-S06,2.37,2026-08-20,USFD,No exception
+TMS-INSP-021,SAAR-S07,2.4,2026-08-21,Foot Patrol,No exception
+TMS-INSP-022,SAAR-S01,1.93,2026-08-22,Push Trolley,Minor observation
+TMS-INSP-023,SAAR-S02,1.56,2026-08-23,Motor Trolley,Attention required
+TMS-INSP-024,SAAR-S03,13.19,2026-08-24,TRC,No exception
+TMS-INSP-025,SAAR-S04,5.32,2026-08-25,USFD,No exception
+TMS-INSP-026,SAAR-S05,8.85,2026-08-26,Foot Patrol,Minor observation
+TMS-INSP-027,SAAR-S06,3.58,2026-08-27,Push Trolley,Attention required
+TMS-INSP-028,SAAR-S07,5.01,2026-08-28,Motor Trolley,No exception
+TMS-INSP-029,SAAR-S01,9.84,2026-08-01,TRC,No exception
+TMS-INSP-030,SAAR-S02,1.37,2026-08-02,USFD,Minor observation
+TMS-INSP-031,SAAR-S03,7.3,2026-08-03,Foot Patrol,Attention required
+TMS-INSP-032,SAAR-S04,5.63,2026-08-04,Push Trolley,No exception
+TMS-INSP-033,SAAR-S05,6.56,2026-08-05,Motor Trolley,No exception
+TMS-INSP-034,SAAR-S06,4.79,2026-08-06,TRC,Minor observation
+TMS-INSP-035,SAAR-S07,2.32,2026-08-07,USFD,Attention required
+TMS-INSP-036,SAAR-S01,6.35,2026-08-08,Foot Patrol,No exception

@@ -1,0 +1,22 @@
+asset_ref,asset_type,section_ref,location_km,synthetic_status
+TMS-SYN-01-01,Rail,SAAR-S01,3.37,active
+TMS-SYN-01-02,Sleeper,SAAR-S01,5.37,active
+TMS-SYN-01-03,Point & Crossing,SAAR-S01,7.37,active
+TMS-SYN-02-01,Rail,SAAR-S02,3.54,active
+TMS-SYN-02-02,Sleeper,SAAR-S02,5.54,active
+TMS-SYN-02-03,Point & Crossing,SAAR-S02,7.54,active
+TMS-SYN-03-01,Rail,SAAR-S03,3.71,active
+TMS-SYN-03-02,Sleeper,SAAR-S03,5.71,active
+TMS-SYN-03-03,Point & Crossing,SAAR-S03,7.71,active
+TMS-SYN-04-01,Rail,SAAR-S04,3.88,active
+TMS-SYN-04-02,Sleeper,SAAR-S04,5.88,active
+TMS-SYN-04-03,Point & Crossing,SAAR-S04,7.88,active
+TMS-SYN-05-01,Rail,SAAR-S05,4.05,active
+TMS-SYN-05-02,Sleeper,SAAR-S05,6.05,active
+TMS-SYN-05-03,Point & Crossing,SAAR-S05,8.05,active
+TMS-SYN-06-01,Rail,SAAR-S06,4.22,active
+TMS-SYN-06-02,Sleeper,SAAR-S06,6.22,active
+TMS-SYN-06-03,Point & Crossing,SAAR-S06,7.5,active
+TMS-SYN-07-01,Rail,SAAR-S07,4.39,active
+TMS-SYN-07-02,Sleeper,SAAR-S07,6.1,active
+TMS-SYN-07-03,Point & Crossing,SAAR-S07,6.1,active

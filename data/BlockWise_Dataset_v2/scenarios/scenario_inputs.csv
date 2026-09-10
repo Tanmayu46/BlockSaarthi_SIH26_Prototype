@@ -1,0 +1,11 @@
+scenario_ref,request_ref,rbs_ref,role,why_needed
+S1,REQ-001,RBS-D001,baseline demand,three departmental requests overlap spatially and temporally
+S1,REQ-002,RBS-D002,baseline demand,three departmental requests overlap spatially and temporally
+S1,REQ-003,RBS-D003,baseline demand,three departmental requests overlap spatially and temporally
+S2,REQ-004,RBS-D004,urgent candidate,deadline is close; evening traffic is dense
+S2,REQ-005,RBS-D005,routine candidate,less urgent; can move to a lower-conflict window
+S3,REQ-006,RBS-D006,resource-constrained candidate,late window may be operationally free but resource window is limited
+S3,REQ-007,,supporting candidate,additional S&T task shares section/resource constraints
+S4,REQ-008,,emergency what-if,injected after baseline plan is generated
+S4,REQ-009,RBS-E001,existing approved work,part of baseline plan before emergency
+S4,REQ-010,,additional candidate,optional to demonstrate local coordination

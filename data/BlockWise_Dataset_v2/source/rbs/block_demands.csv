@@ -1,0 +1,8 @@
+demand_ref,department,section_ref,requested_start,requested_end,status,work_summary
+RBS-D001,Engineering,SAAR-S03,2026-10-01 22:00,2026-10-02 01:00,Draft,Rail/track maintenance
+RBS-D002,S&T,SAAR-S03,2026-10-01 22:30,2026-10-02 00:30,Draft,Signalling maintenance
+RBS-D003,TRD,SAAR-S03,2026-10-01 22:15,2026-10-02 01:15,Draft,Traction maintenance
+RBS-D004,Engineering,SAAR-S05,2026-10-01 17:30,2026-10-01 20:00,Draft,Track maintenance
+RBS-D005,S&T,SAAR-S05,2026-10-01 20:00,2026-10-01 21:00,Draft,Signalling maintenance
+RBS-D006,Engineering,SAAR-S02,2026-10-01 22:00,2026-10-02 00:00,Draft,Track maintenance
+RBS-D007,S&T,SAAR-S04,2026-10-01 22:30,2026-10-02 00:00,Draft,Signalling maintenance

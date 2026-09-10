@@ -1,0 +1,21 @@
+request_ref,department,source_system,source_ref,section_ref,location_km,work_summary,reported_at,deadline,duration_min,scenario_ref
+REQ-001,Engineering,TMS,TMS-D001,SAAR-S03,5.6,Rail fracture,2026-09-24 00:00,2026-10-03 23:59,120,S1
+REQ-002,S&T,SMMS,SMMS-F001,SAAR-S03,5.4,Signal failure maintenance,2026-09-25 11:20,2026-10-04 23:59,90,S1
+REQ-003,TRD,TDMS,TDMS-F001,SAAR-S03,6.0,OHE maintenance,2026-09-25 13:00,2026-10-04 23:59,150,S1
+REQ-004,Engineering,TMS,TMS-D002,SAAR-S05,3.4,Track condition attention,2026-09-25 00:00,2026-10-03 18:30,90,S2
+REQ-005,S&T,SMMS,SMMS-F002,SAAR-S05,3.0,Signal maintenance,2026-09-27 09:40,2026-10-10 23:59,60,S2
+REQ-006,Engineering,TMS,TMS-D003,SAAR-S02,4.2,Rail defect attention,2026-09-20 00:00,2026-10-05 23:59,120,S3
+REQ-007,S&T,SMMS,SMMS-F004,SAAR-S02,5.7,Track circuit maintenance,2026-09-29 16:10,2026-10-06 23:59,60,S3
+REQ-008,S&T,SMMS,SMMS-F003,SAAR-S04,4.9,Signal failure maintenance,2026-09-28 14:10,2026-10-03 23:59,90,S4
+REQ-009,Engineering,TMS,TMS-D005,SAAR-S04,2.7,Track maintenance,2026-09-27 00:00,2026-10-06 23:59,120,S4
+REQ-010,TRD,TDMS,TDMS-F003,SAAR-S04,5.2,Traction maintenance,2026-09-28 10:45,2026-10-07 23:59,90,S4
+REQ-011,Engineering,TMS,TMS-D004,SAAR-S03,9.8,P&C attention,2026-09-26 00:00,2026-10-15 23:59,90,BG
+REQ-012,Engineering,TMS,TMS-D006,SAAR-S06,4.8,Track attention,2026-09-28 00:00,2026-10-18 23:59,90,BG
+REQ-013,Engineering,TMS,TMS-D007,SAAR-S01,5.1,Rail joint attention,2026-09-29 00:00,2026-10-16 23:59,90,BG
+REQ-014,Engineering,TMS,TMS-D008,SAAR-S07,2.3,Routine track attention,2026-08-29 00:00,2026-10-30 23:59,60,BG
+REQ-015,Engineering,TMS,TMS-D009,SAAR-S02,6.1,Routine sleeper attention,2026-08-31 00:00,2026-10-28 23:59,60,BG
+REQ-016,Engineering,TMS,TMS-D010,SAAR-S05,7.3,Routine rail attention,2026-09-01 00:00,2026-11-02 23:59,60,BG
+REQ-017,Engineering,TMS,TMS-D011,SAAR-S01,8.2,Routine P&C attention,2026-09-02 00:00,2026-10-25 23:59,90,BG
+REQ-018,Engineering,TMS,TMS-D012,SAAR-S06,2.1,Routine rail attention,2026-09-03 00:00,2026-10-31 23:59,60,BG
+REQ-019,Engineering,TMS,TMS-D013,SAAR-S04,5.6,Routine sleeper attention,2026-09-04 00:00,2026-11-04 23:59,60,BG
+REQ-020,Engineering,TMS,TMS-D014,SAAR-S07,4.7,Routine rail attention,2026-09-05 00:00,2026-11-05 23:59,60,BG
